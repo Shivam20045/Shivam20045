@@ -42,7 +42,7 @@ An AI-powered mock interview platform with voice-based interviews.
 - End-to-end Clerk → Postgres user sync via webhook pipeline
 - Live and deployed on **Vercel**
 
-###  Rent a Ride – Full Stack Car Rental Platform
+### 🚗 Rent a Ride – Full Stack Car Rental Platform
 Developed a full-stack car rental platform with separate User, Admin, and Vendor modules
 - Built with **React.js, Node.js, Express.js, MongoDB, AWS**
 - Implemented JWT authentication with access and refresh tokens, protected routes
