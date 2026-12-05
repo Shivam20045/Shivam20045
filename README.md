@@ -35,18 +35,18 @@
 
 ### 🔭 Featured Projects
 
-### 🏠 3DHouse24x7
-A client-facing customer review management platform.
-- Built with **Next.js 14, TypeScript, Supabase**
-- Migrated from a local JSON backend to a full Supabase-backed data layer
-- Live and deployed on **Vercel**
-
 ### 🎙️ Prep-Master
 An AI-powered mock interview platform with voice-based interviews.
 - Stack: **Next.js, Supabase, Prisma, Clerk, Google Gemini, Vapi**
 - Custom dark "green-mist" UI, designed to feel hand-crafted rather than AI-generated
 - End-to-end Clerk → Postgres user sync via webhook pipeline
 - Live and deployed on **Vercel**
+
+###  Rent a Ride – Full Stack Car Rental Platform
+Developed a full-stack car rental platform with separate User, Admin, and Vendor modules
+- Built with **React.js, Node.js, Express.js, MongoDB, AWS**
+- Implemented JWT authentication with access and refresh tokens, protected routes
+-  Integrated vehicle search, filtering, sorting, dynamic location selection
 
 ---
 
